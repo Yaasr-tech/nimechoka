@@ -1,0 +1,18 @@
+/* src/index.css */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-image: url('./assets/logo.jpg'); /* Updated image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
